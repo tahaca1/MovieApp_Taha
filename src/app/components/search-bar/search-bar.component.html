@@ -1,0 +1,10 @@
+<div class="search-container">
+  <div class="search-box">
+    <fa-icon [icon]="faSearch" class="search-icon"></fa-icon>
+    <input 
+      type="text" 
+      placeholder="movie title" 
+      (input)="onSearch($event)"
+    >
+  </div>
+</div>

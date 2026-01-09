@@ -1,0 +1,68 @@
+.detail-container {
+  background-color: black;
+  color: white;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.movie-content {
+  display: flex;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.poster-section {
+  position: relative;
+  flex: 0 0 300px;
+}
+
+.poster-section img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.heart-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: red;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.info-section {
+  flex: 1;
+}
+
+.info-section h2 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.info-table td {
+  padding: 8px 0;
+}
+
+.info-table td:first-child {
+  font-weight: bold;
+  width: 150px;
+  color: #ffcc00;
+}
+
+.overview h3 {
+  color: #ffcc00;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+}
+
+.overview p {
+  line-height: 1.6;
+  color: #ccc;
+}

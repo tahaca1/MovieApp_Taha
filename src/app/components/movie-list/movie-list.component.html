@@ -1,0 +1,17 @@
+<app-head-bar></app-head-bar>
+<app-search-bar (searchEvent)="handleSearch($event)"></app-search-bar>
+
+<div class="movie-grid" *ngIf="movies.length > 0; else noMovies">
+  <div class="movie-card" *ngFor="let movie of movies" [routerLink]="['/movie', movie.id]">
+    <img [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path" [alt]="movie.title">
+    <div class="movie-info">
+      <h3>{{ movie.title }}</h3>
+    </div>
+  </div>
+</div>
+
+<ng-template #noMovies>
+  <div class="no-results">
+    <p>Aucun film trouvé.</p>
+  </div>
+</ng-template>

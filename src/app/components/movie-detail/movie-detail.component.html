@@ -1,0 +1,46 @@
+<app-head-bar></app-head-bar>
+
+<div class="detail-container" *ngIf="movie">
+  <div class="movie-content">
+    <div class="poster-section">
+      <img [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path" [alt]="movie.title">
+      <fa-icon [icon]="faHeart" class="heart-icon"></fa-icon>
+    </div>
+    
+    <div class="info-section">
+      <h2>{{ movie.title }}</h2>
+      
+      <table class="info-table">
+        <tr>
+          <td>Original title</td>
+          <td>{{ movie.original_title }}</td>
+        </tr>
+        <tr>
+          <td>Original language</td>
+          <td>{{ movie.original_language }}</td>
+        </tr>
+        <tr>
+          <td>Release date</td>
+          <td>{{ movie.release_date }}</td>
+        </tr>
+        <tr>
+          <td>Popularity</td>
+          <td>{{ movie.popularity }}</td>
+        </tr>
+        <tr>
+          <td>Vote average</td>
+          <td>{{ movie.vote_average }}</td>
+        </tr>
+        <tr>
+          <td>Vote count</td>
+          <td>{{ movie.vote_count }}</td>
+        </tr>
+      </table>
+
+      <div class="overview">
+        <h3>Overview</h3>
+        <p>{{ movie.overview }}</p>
+      </div>
+    </div>
+  </div>
+</div>
